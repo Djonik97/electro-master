@@ -1,21 +1,15 @@
 {
-  "name": "ELECTRO MASTER",
+  "name": "ELECTRO MASTER 3.0",
   "short_name": "ElectroMaster",
   "start_url": "./",
+  "scope": "./",
   "display": "standalone",
-  "background_color": "#eef2f6",
-  "theme_color": "#142235",
+  "background_color": "#101820",
+  "theme_color": "#101820",
   "lang": "ru",
+  "description": "Профессиональный сметчик и журнал электромонтажных объектов",
   "icons": [
-    {
-      "src": "icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png"
-    },
-    {
-      "src": "icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png"
-    }
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}
   ]
 }
